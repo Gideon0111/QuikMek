@@ -1,0 +1,79 @@
+.cta-section {
+  background: red;
+  color: white;
+  padding: 70px 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.cta-content {
+  max-width: 800px;
+}
+.cta-content h2 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.cta-content p {
+  font-size: 18px;
+  opacity: 0.9;
+  margin-bottom: 40px;
+}
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+.cta-primary {
+  padding: 15px 35px;
+  font-size: 16px;
+  font-weight: 700;
+  border: none;
+  border-radius: 40px;
+  background: white;
+  color: #d63e2a;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.cta-primary:hover {
+  transform: scale(1.07);
+  color: white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+.cta-secondary {
+  padding: 15px 35px;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 40px;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.cta-secondary:hover {
+  background: white;
+  color: #d63e2a;
+  transform: scale(1.05);
+}
+.trust-badges {
+  display: flex;
+  justify-content: center;
+  gap: 70px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 14px;
+  opacity: 0.95;
+}
+.badge span {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
